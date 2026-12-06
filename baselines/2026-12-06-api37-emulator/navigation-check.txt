@@ -1,0 +1,4 @@
+After Back:
+      topResumedActivity=ActivityRecord{72296979 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t3}
+After reopen:
+    topResumedActivity=ActivityRecord{33213755 u0 app.zero.logo/android.app.Activity t47}

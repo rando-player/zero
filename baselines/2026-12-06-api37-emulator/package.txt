@@ -1,0 +1,89 @@
+Activity Resolver Table:
+  Non-Data Actions:
+      android.intent.action.MAIN:
+        2f96ed4 app.zero.logo/android.app.Activity filter ff0f87d
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+
+Domain verification status:
+
+Key Set Manager:
+  [app.zero.logo]
+      Signing KeySets: 69
+
+Packages:
+  Package [app.zero.logo] (2ca30d1):
+    appId=10235
+    pccId=-1
+    pkg=Package{f68fec2 app.zero.logo}
+    codePath=/data/app/~~MSkdQ7ENVmq9NUpB_DIxCw==/app.zero.logo-9iGIHxAL2ZvwdygAHId7aQ==
+    resourcePath=/data/app/~~MSkdQ7ENVmq9NUpB_DIxCw==/app.zero.logo-9iGIHxAL2ZvwdygAHId7aQ==
+    legacyNativeLibraryDir=/data/app/~~MSkdQ7ENVmq9NUpB_DIxCw==/app.zero.logo-9iGIHxAL2ZvwdygAHId7aQ==/lib
+    extractNativeLibs=true
+    primaryCpuAbi=null
+    secondaryCpuAbi=null
+    cpuAbiOverride=null
+    versionCode=1 minSdk=26 targetSdk=35
+    minExtensionVersions=[]
+    versionName=0.0
+    hiddenApiEnforcementPolicy=2
+    usesNonSdkApi=false
+    splits=[base]
+    apkSigningVersion=3
+    flags=[ ALLOW_CLEAR_USER_DATA ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    pageSizeCompat=0
+    scannedAsStoppedSystemApp=false
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    timeStamp=2026-12-06 11:39:31
+    lastUpdateTime=2026-12-06 11:39:31
+    installerPackageName=null
+    installerPackageUid=-1
+    initiatingPackageName=com.android.shell
+    originatingPackageName=null
+    packageSource=1
+    appMetadataFilePath=null
+    appMetadataSource=0
+    signatures=PackageSignatures{b73ceef version:3, signatures:[254f8d13], past signatures:[]}
+    installPermissionsFixed=false
+    pkgFlags=[ ALLOW_CLEAR_USER_DATA ]
+    privatePkgFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    apexModuleName=null
+    User 0: ceDataInode=573452 deDataInode=402082 pccCeDataInode=0 pccDeDataInode=0 installed=true hidden=false suspended=false appLockEnabled=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false quarantined=false
+      installReason=0
+      dataDir=/data/user/0/app.zero.logo
+      firstInstallTime=2026-12-06 11:39:31
+      uninstallReason=0
+      overlay paths:
+        /product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk
+        /data/resource-cache/com.android.systemui-neutral-2Irk.frro
+        /data/resource-cache/com.android.systemui-accent-RR0N.frro
+        /data/resource-cache/com.android.systemui-dynamic-JcDc.frro
+      legacy overlay paths:
+        /product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk
+      runtime permissions:
+
+Queries:
+  system apps queryable: false
+  queries via forceQueryable:
+  queries via package name:
+  queries via component:
+    com.google.android.as.oss:
+      app.zero.logo
+    com.google.android.as:
+      app.zero.logo
+    com.google.android.settings.intelligence:
+      app.zero.logo
+    com.google.android.apps.accessibility.voiceaccess:
+      app.zero.logo
+  queryable via interaction:
+    User 0:
+      [com.android.providers.settings,com.android.dynsystem,com.android.localtransport,com.android.emulator.multidisplay,com.android.inputdevices,com.android.DeviceAsWebcam,android,com.android.location.fused,com.android.settings,com.android.keychain,com.android.server.telecom]:
+        app.zero.logo
+      com.google.android.inputmethod.latin:
+        app.zero.logo
+  queryable via uses-library:
+
+Dexopt state:
+  [app.zero.logo]

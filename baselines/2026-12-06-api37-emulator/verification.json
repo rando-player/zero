@@ -1,0 +1,110 @@
+{
+  "independent_statistics": {
+    "cold_launch_total_time_ms": "independently recomputed from raw rows with Python statistics",
+    "cold_launch_wait_time_ms": "independently recomputed from raw rows with Python statistics",
+    "return_from_home_wait_time_ms": "independently recomputed from raw rows with Python statistics"
+  },
+  "cold_rows": 30,
+  "return_rows": 30,
+  "warmup_rows_excluded": 10,
+  "csv_rows_including_warmups": 70,
+  "all_original_tag_files_unchanged": true,
+  "original_files_checked": [
+    ".gitignore",
+    "AndroidManifest.xml",
+    "README.md",
+    "VALIDATION.md",
+    "build.cjs",
+    "res/drawable/icon.xml",
+    "res/drawable/logo.xml",
+    "res/drawable/screen.xml",
+    "res/values/styles.xml"
+  ],
+  "local_and_installed_apk_match_published_sha256": true,
+  "no_requested_permissions": true,
+  "v2_and_v3_signature_verified": true,
+  "archive_entries": [
+    {
+      "path": "AndroidManifest.xml",
+      "uncompressed_bytes": 2176,
+      "compressed_bytes": 792
+    },
+    {
+      "path": "res/drawable/icon.xml",
+      "uncompressed_bytes": 448,
+      "compressed_bytes": 221
+    },
+    {
+      "path": "res/drawable/logo.xml",
+      "uncompressed_bytes": 716,
+      "compressed_bytes": 364
+    },
+    {
+      "path": "res/drawable/screen.xml",
+      "uncompressed_bytes": 536,
+      "compressed_bytes": 256
+    },
+    {
+      "path": "resources.arsc",
+      "uncompressed_bytes": 932,
+      "compressed_bytes": 932
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "portrait.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "08fac6f0dd350887ced584914a9fa66626ef0cc4b61e6babc3edaff4015cb6c3",
+      "center_region_nonblack_bbox": [
+        110,
+        234,
+        290,
+        466
+      ],
+      "logo_visually_inspected": true
+    },
+    {
+      "file": "portrait-after-idle.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "b00d09c2042eeeeee84f4e13eee54a7874c2a469ee28e7166a03f4078a0d7e22",
+      "center_region_nonblack_bbox": [
+        110,
+        234,
+        290,
+        466
+      ],
+      "logo_visually_inspected": true
+    },
+    {
+      "file": "landscape.png",
+      "width": 2400,
+      "height": 1080,
+      "sha256": "c9c846b658ab5d9bca79e16ddcb4f1c2c8e53ed6cd2e19511b4614dbf70cdebb",
+      "center_region_nonblack_bbox": [
+        110,
+        234,
+        290,
+        466
+      ],
+      "logo_visually_inspected": true
+    },
+    {
+      "file": "portrait-restored.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "b00d09c2042eeeeee84f4e13eee54a7874c2a469ee28e7166a03f4078a0d7e22",
+      "center_region_nonblack_bbox": [
+        110,
+        234,
+        290,
+        466
+      ],
+      "logo_visually_inspected": true
+    }
+  ],
+  "idle_and_restored_portrait_byte_identical": true,
+  "device_awake_before_and_after": true,
+  "navigation_passed": true
+}

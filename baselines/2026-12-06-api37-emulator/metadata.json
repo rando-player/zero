@@ -1,0 +1,59 @@
+{
+  "started_at_utc": "2026-12-06T20:12:23.812Z",
+  "source_commit": "6065395e97cb0309f5b679329fda48736bbaac2b",
+  "version": "0.0",
+  "package": "app.zero.logo",
+  "apk_bytes": 8542,
+  "apk_sha256": "f4499443c37ca896931cdeb6ecaa9e4d99057c28d2d96d638a2bad0afd76e5e5",
+  "installed_apk_sha256": "f4499443c37ca896931cdeb6ecaa9e4d99057c28d2d96d638a2bad0afd76e5e5",
+  "source_files_sha256": {
+    "AndroidManifest.xml": "5cbb069474ebd50eac723ca3723feb5d32dd49336f14c420bff56dc8e8e8abde",
+    "build.cjs": "96fbf10ca808d2d2a997e59bed121effc2213fc3b831c884ff3302c6c0250f18",
+    ".gitignore": "04c224a8cc40cd17d684e7f55717b06821ff8fe6622ecd6b67c24d0c785b5d89",
+    "res/drawable/icon.xml": "482cba27bee7c58ad53f27e34dcc03efc46cb37568901c41e36f51a8b3ccd62c",
+    "res/drawable/logo.xml": "ac475a43b5b54604a124359997b3a89198e6c81a423abf58349510ceac505e7a",
+    "res/drawable/screen.xml": "e4a0d3b819c4d6f211f8dea3ff893c4e0e9557b9c9760be3574144f61d4dfe83",
+    "res/values/styles.xml": "b075d8f5a7a645ac73aa389544ab60b694f88da893e3430ea97c566a685ac299"
+  },
+  "device": {
+    "serial": "emulator-5554",
+    "emulator": "1",
+    "model": "sdk_gphone64_x86_64",
+    "abi": "x86_64",
+    "api": "37",
+    "android_release": "17",
+    "fingerprint": "google/sdk_gphone64_x86_64/emu64xa:17/CE2A.260420.051.A2/16418371:user/release-keys",
+    "resolution": "Physical size: 1080x2400",
+    "density": "Physical density: 420",
+    "uptime_at_start": "2046.97 11469.23"
+  },
+  "host": {
+    "os": "Windows_NT",
+    "release": "10.0.26300",
+    "architecture": "x64",
+    "logical_cpus": 32,
+    "cpu_model": "Intel(R) Core(TM) i9-14900KF",
+    "total_memory_bytes": 137267269632,
+    "node": "v24.22.1"
+  },
+  "animation_scales": {
+    "window_animation_scale": "1.0",
+    "transition_animation_scale": "1.0",
+    "animator_duration_scale": "null"
+  },
+  "method": {
+    "cold_warmups": 5,
+    "cold_measured": 30,
+    "hot_warmups": 5,
+    "hot_measured": 30,
+    "cold_settle_ms": 1000,
+    "home_settle_ms": 700,
+    "return_settle_ms": 700,
+    "idle_seconds": 60,
+    "cold_definition": "am force-stop; assert no process; launch MAIN/LAUNCHER NEW_TASK|RESET_TASK_IF_NEEDED; filesystem caches not cleared",
+    "hot_definition": "Home; MAIN/LAUNCHER with same flags; require same process; Android may report UNKNOWN and omit TotalTime",
+    "percentile": "nearest-rank ceil(0.95*N); median averages the middle two for even N",
+    "visual_timing_limit": "am TotalTime / Displayed is Android first-draw reporting, not camera-measured time to logo; screenshots verify appearance separately"
+  },
+  "environment_changes": "Animation scales, cache contents, app data, display brightness and power settings not changed. Rotation is changed only after timing and idle tests and restored in finally."
+}

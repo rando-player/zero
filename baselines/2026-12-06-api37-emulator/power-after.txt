@@ -1,0 +1,5 @@
+  mWakefulness=Awake
+  mIsPowered=true
+  mScreenOffTimeoutSetting=2147483647
+  mIsPowered=true
+mWakefulness=1

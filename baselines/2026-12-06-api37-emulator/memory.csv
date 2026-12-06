@@ -1,0 +1,5 @@
+label,device_uptime_seconds,total_pss_kb,total_rss_kb,total_swap_pss_kb,activities,views
+0s,2192.37,13677,124148,134,1,4
+10s,2202.31,16036,127968,60,1,4
+30s,2222.32,16016,127948,60,1,4
+60s,2252.34,16012,127944,60,1,4

@@ -1,0 +1,116 @@
+{
+  "completed_at_utc": "2026-12-06T20:15:56.079Z",
+  "cold_launch_total_time_ms": {
+    "n": 30,
+    "min": 174,
+    "median": 186.5,
+    "p95_nearest_rank": 206,
+    "max": 214,
+    "mean": 188.2,
+    "standard_deviation_population": 9.38
+  },
+  "cold_launch_wait_time_ms": {
+    "n": 30,
+    "min": 178,
+    "median": 190,
+    "p95_nearest_rank": 209,
+    "max": 215,
+    "mean": 191.73,
+    "standard_deviation_population": 8.93
+  },
+  "return_from_home_wait_time_ms": {
+    "n": 30,
+    "min": 8,
+    "median": 12.5,
+    "p95_nearest_rank": 14,
+    "max": 15,
+    "mean": 12,
+    "standard_deviation_population": 1.73
+  },
+  "return_from_home_total_time_ms": null,
+  "cold_launch_states": [
+    "COLD"
+  ],
+  "return_launch_states": [
+    "UNKNOWN (0)"
+  ],
+  "all_return_processes_preserved": true,
+  "idle": {
+    "memory": [
+      {
+        "label": "0s",
+        "device_uptime_seconds": 2192.37,
+        "total_pss_kb": 13677,
+        "total_rss_kb": 124148,
+        "total_swap_pss_kb": 134,
+        "activities": 1,
+        "views": 4
+      },
+      {
+        "label": "10s",
+        "device_uptime_seconds": 2202.31,
+        "total_pss_kb": 16036,
+        "total_rss_kb": 127968,
+        "total_swap_pss_kb": 60,
+        "activities": 1,
+        "views": 4
+      },
+      {
+        "label": "30s",
+        "device_uptime_seconds": 2222.32,
+        "total_pss_kb": 16016,
+        "total_rss_kb": 127948,
+        "total_swap_pss_kb": 60,
+        "activities": 1,
+        "views": 4
+      },
+      {
+        "label": "60s",
+        "device_uptime_seconds": 2252.34,
+        "total_pss_kb": 16012,
+        "total_rss_kb": 127944,
+        "total_swap_pss_kb": 60,
+        "activities": 1,
+        "views": 4
+      }
+    ],
+    "cpu_before": {
+      "pid": 8889,
+      "uptime_seconds": 2192.14,
+      "user_ticks": 3,
+      "system_ticks": 16,
+      "process_start_ticks": 218683,
+      "raw": "8889 (app.zero.logo) S 503 503 0 0 -1 4194624 5028 0 0 0 3 16 0 0 10 -10 19 0 218683 17150246912 30877 18446744073709551615 1 1 0 0 0 0 4612 1 1073775864 0 0 0 17 3 0 0 0 0 0 0 0 0 0 0 0 0 0"
+    },
+    "cpu_after": {
+      "pid": 8889,
+      "uptime_seconds": 2252.43,
+      "user_ticks": 6,
+      "system_ticks": 17,
+      "process_start_ticks": 218683,
+      "raw": "8889 (app.zero.logo) S 503 503 0 0 -1 4194624 7064 0 0 0 6 17 0 0 10 -10 19 0 218683 16736968704 31830 18446744073709551615 1 1 0 0 0 0 4612 1 1073775864 0 0 0 17 2 0 0 0 0 0 0 0 0 0 0 0 0 0"
+    },
+    "clock_ticks_per_second": 100,
+    "elapsed_device_seconds": 60.289999999999964,
+    "cpu_ticks_delta": 4,
+    "cpu_seconds": 0.04,
+    "average_cpu_percent_of_one_vcpu": 0.0663,
+    "rendered_frames_before": 1,
+    "rendered_frames_after": 1,
+    "note": "Memory/graphics probes add measurement overhead. This is process CPU on an emulator, not battery energy. Zero ticks means below the tick resolution, not proof of no work."
+  },
+  "apk_unchanged": true,
+  "source_unchanged": true,
+  "navigation": {
+    "back_left_zero": true,
+    "reopen_resumed_zero": true
+  },
+  "visual_check": {
+    "status": "passed",
+    "portrait": "white zero centered on black",
+    "after_60_seconds_idle": "white zero remains visible; byte-identical to restored portrait screenshot",
+    "landscape": "white zero centered on black",
+    "restored_portrait": "matches idle portrait exactly",
+    "evidence": "verification.json and four PNG screenshots"
+  }
+}
